@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI FAQ Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="chat-panel" aria-label="FAQ chatbot">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">NLP FAQ Assistant</p>
+            <h1>AI FAQ Chatbot</h1>
+          </div>
+          <span class="status" id="status">Online</span>
+        </header>
+
+        <div class="messages" id="messages" aria-live="polite">
+          <article class="message bot">
+            <div class="bubble">Hi, ask me a support question and I will match it with the closest FAQ.</div>
+          </article>
+        </div>
+
+        <form class="composer" id="chat-form">
+          <input
+            id="message-input"
+            type="text"
+            autocomplete="off"
+            placeholder="Ask a question..."
+            aria-label="Ask a question"
+            required
+          >
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <aside class="faq-panel" aria-label="Sample questions">
+        <h2>Try Asking</h2>
+        <button class="prompt" type="button">How do I reset my password?</button>
+        <button class="prompt" type="button">What are your support hours?</button>
+        <button class="prompt" type="button">How do I check my ticket status?</button>
+      </aside>
+    </main>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>

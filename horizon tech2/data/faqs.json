@@ -1,0 +1,96 @@
+[
+  {
+    "id": "reset-password",
+    "question": "How do I reset my password?",
+    "answer": "Click Forgot Password on the sign-in page, enter your registered email address, and follow the reset link sent to your inbox.",
+    "intent": "account_password_reset",
+    "aliases": [
+      "I forgot my password",
+      "I lost my password",
+      "Change my password",
+      "Password reset help"
+    ],
+    "keywords": [
+      "password",
+      "reset",
+      "forgot password",
+      "login problem"
+    ]
+  },
+  {
+    "id": "support-hours",
+    "question": "What are your support hours?",
+    "answer": "Support is available Monday through Friday, 9 AM to 6 PM.",
+    "intent": "support_hours",
+    "aliases": [
+      "When are you open?",
+      "What time is support available?",
+      "Support timing",
+      "When can I contact support?"
+    ],
+    "keywords": [
+      "hours",
+      "support",
+      "open",
+      "available",
+      "timing"
+    ]
+  },
+  {
+    "id": "update-profile",
+    "question": "How can I update my profile information?",
+    "answer": "Go to Account Settings, choose Profile, update your details, and save the changes.",
+    "intent": "profile_update",
+    "aliases": [
+      "Change my account details",
+      "Edit my profile",
+      "Update my account information",
+      "Change personal information"
+    ],
+    "keywords": [
+      "profile",
+      "account",
+      "details",
+      "information",
+      "update"
+    ]
+  },
+  {
+    "id": "ticket-status",
+    "question": "How do I check my ticket status?",
+    "answer": "Open the Support section and enter your ticket ID to view the latest status and responses.",
+    "intent": "ticket_status",
+    "aliases": [
+      "Ticket update",
+      "Check my support case",
+      "Where is my ticket?",
+      "Track my issue"
+    ],
+    "keywords": [
+      "ticket",
+      "status",
+      "case",
+      "issue",
+      "track"
+    ]
+  },
+  {
+    "id": "data-security",
+    "question": "Is my data secure?",
+    "answer": "Yes. The application uses secure API handling practices and can be configured with protected admin endpoints for FAQ management.",
+    "intent": "security",
+    "aliases": [
+      "Is my information safe?",
+      "How is my data protected?",
+      "Do you protect my privacy?",
+      "Is my account secure?"
+    ],
+    "keywords": [
+      "data",
+      "secure",
+      "security",
+      "privacy",
+      "safe"
+    ]
+  }
+]
